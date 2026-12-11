@@ -1,2 +1,3 @@
-# vice-streets
-Vice Streets 3D — browser-based open-world game
+# Vice Streets 3D
+
+A browser-based 3D open-world game.
